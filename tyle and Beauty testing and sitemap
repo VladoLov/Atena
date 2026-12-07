@@ -1,0 +1,16 @@
+ messages/bhs.json                                  |  57 [32m++++++++[m
+ messages/en.json                                   |  59 [32m++++++++[m[31m-[m
+ public/helix-network.svg                           |  37 [32m++++++[m
+ public/honeycomb.svg                               |   9 [32m++[m
+ public/robots.txt                                  |   4 [32m+[m
+ public/sitemap.xml                                 | 117 [32m+++++++++++++++++[m
+ src/app/[locale]/page.js                           |  22 [32m++[m[31m--[m
+ .../lifestyle-beauty-genetic-testing/page.jsx      | 146 [32m+++++++++++++++++++++[m
+ src/components/Footer2.jsx                         |  27 [32m++[m[31m--[m
+ src/components/SensorIcons.jsx                     | 102 [32m++++++++++++++[m
+ src/components/component/DropDown.jsx              |   6 [32m+[m
+ src/components/component/FinalNavbar.jsx           |  20 [32m++[m[31m-[m
+ src/components/component/FlipCard.jsx              |  82 [32m++++++++[m[31m----[m
+ .../component/LifestyleBeautySection.jsx           |  95 [32m++++++++++++++[m
+ tailwind.config.js                                 |   9 [32m++[m
+ 15 files changed, 731 insertions(+), 61 deletions(-)
