@@ -59,7 +59,7 @@ export default function LifestyleBeautyGeneticTesting() {
     <main>
       <section className="relative flex h-[300px] items-center justify-center md:h-[400px] lg:h-[500px]">
         <Image
-          src="/proactive-genomic-health.webp"
+          src="/lifestyle-beauty-hero.webp"
           alt=""
           fill
           sizes="100vw"
