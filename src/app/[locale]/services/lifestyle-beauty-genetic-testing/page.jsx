@@ -67,7 +67,7 @@ export default function LifestyleBeautyGeneticTesting() {
           priority
         />
         <div className="absolute inset-0 bg-black/50" />
-        <h1 className="relative px-4 text-center text-4xl font-bold text-white md:text-5xl lg:text-6xl">
+        <h1 className="relative px-4 text-balance text-center text-4xl font-bold text-white md:text-5xl lg:text-6xl">
           {t("title")}
         </h1>
       </section>
