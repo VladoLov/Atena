@@ -10,7 +10,7 @@ function Header() {
   return (
     <header className="w-full sticky top-0 left-0 z-50 font-oswald bg-white ">
       <DropDown />
-      <div className="hidden md:flex  lg:grid grid-cols-2 justify-end mt-2  px-4 mb-2 items-center">
+      <div className="hidden md:flex  lg:grid grid-cols-2 justify-end px-4 py-2 mt-2 items-center">
         <div className="flex items-center justify-start">
           <Link href="/" className="items-center flex justify-start">
             <Image

@@ -3,12 +3,13 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 // Placeholder partner data - replace with your actual partner information
 const partners = [
-  /*  {
-    name: "GenomeTech Labs",
-    logo: "/iBio.png",
-    url: "https://ibio.hu",
-    description: "Specialized in advanced NGS sequencing technologies",
-  }, */
+  {
+    name: "Novogenia",
+    logo: "/novogenia.png",
+    url: "https://www.novogenia.com/",
+    description:
+      "PERSONALIZED products, services and therapies based on YOUR unique BIOLOGICAL DATA",
+  },
   {
     name: "BioDiagnostics Inc.",
     logo: "/dna-genotek.png",
@@ -27,7 +28,7 @@ export default function PartnersCarousel() {
           {t("title")}
         </h2>
 
-        <div className="grid grid-cols-1 gap-2 md:gap-12">
+        <div className="grid grid-cols-1 gap-2 lg:grid-cols-2 md:gap-12">
           {/** back this when we find more partners in div above  md:grid-cols-2  */}
           {partners.map((partner, index) => (
             <div
