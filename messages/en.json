@@ -107,7 +107,8 @@
       "genomic_response": "Pharmacogenomics",
       "pathogen": "Pathogen NGS Profiling",
       "client_specific": "Client-specific NGS testing",
-      "family_relationship_testing": "Family Relationship Testing"
+      "family_relationship_testing": "Family Relationship Testing",
+      "lifestyle_beauty_genetic_testing": "Lifestyle and Beauty Genetic Testing"
     },
     "consulting": "Consulting services",
     "information": {
@@ -451,5 +452,61 @@
       "description": "Contact Atena Genomics for inquiries about genetic testing services, consultations, or partnership opportunities. Reach out to our expert team.",
       "keywords": "Contact Atena Genomics, Genetic Testing Contact, Genomics Support, Consultation, Partnership"
     }
+  },
+  "LifestyleBeautyTesting": {
+    "title": "Lifestyle & Beauty Genetic Testing",
+    "home": {
+      "eyebrow": "NEW AT ATENA GENOMICS — LIFESTYLE & BEAUTY GENETIC TESTING",
+      "heading": "Discover what your DNA can do for you.",
+      "intro": "What if you could make more informed decisions about your nutrition, weight, fitness, wellbeing and skincare based on your own genetic profile?",
+      "invitation": "Discover our new range of genetic tests and take the first step towards a lifestyle tailored to you.",
+      "sensors": {
+        "weight": "Understand your metabolism and discover a more personalised approach to weight management.",
+        "nutrition": "Discover how your body processes nutrients and make more informed dietary choices.",
+        "performance": "Understand your genetic predispositions for strength, endurance, physical performance and recovery.",
+        "burnout": "Gain insights into your genetic predispositions related to stress response and stress management.",
+        "biologicalAge": "Discover the genetic factors behind ageing and take a proactive approach to healthy ageing.",
+        "beauty": "Discover your skin's genetic profile and personalise your skincare from within."
+      },
+      "closing": "Stop guessing. Start understanding your genetics.",
+      "closingDescription": "Explore our genetic tests and discover which one is right for you.",
+      "cta": "Explore & Order Your Genetic Test",
+      "learnMore": "Learn more"
+    },
+    "lifestyle": {
+      "title": "Lifestyle Genetic Testing",
+      "description": "Lifestyle genetic testing provides insights into individual genetic predispositions associated with nutrition, metabolism, weight regulation, physical performance, stress response and ageing. By identifying genetic variations involved in these biological processes, the analyses provide a foundation for personalised nutrition, physical activity and lifestyle decisions."
+    },
+    "beauty": {
+      "title": "Beauty Genetic Testing",
+      "description": "Beauty genetic testing provides insights into genetic factors associated with skin structure, hydration, protective mechanisms and ageing, offering a foundation for personalised skincare based on individual genetic characteristics."
+    },
+    "sensors": {
+      "weight": {
+        "title": "Weight Sensor",
+        "description": "Genetic analysis of factors associated with body weight regulation, fat and carbohydrate metabolism, appetite, satiety and individual responses to physical activity and calorie restriction, providing insights to support personalised nutrition and weight management strategies."
+      },
+      "nutrition": {
+        "title": "Nutrition Sensor",
+        "description": "Genetic analysis of factors influencing nutrient metabolism, vitamin and mineral utilisation, food intolerances and sensitivity to specific dietary components, providing insights to support personalised nutrition and informed dietary choices."
+      },
+      "performance": {
+        "title": "Performance Sensor",
+        "description": "Genetic analysis of 26 performance-related genes associated with muscle development, strength, endurance, oxygen utilisation, recovery following physical activity and susceptibility to sports-related injuries, providing a foundation for personalised training and sports nutrition strategies."
+      },
+      "burnout": {
+        "title": "Burnout Sensor",
+        "description": "Genetic analysis of factors associated with the metabolism of stress-related neurotransmitters, individual responses to stress and regulation of behavioural impulses, providing insights to support personalised stress management and lifestyle strategies."
+      },
+      "biologicalAge": {
+        "title": "Biological Age Sensor",
+        "description": "Genetic analysis of factors associated with biological ageing and the body's protective mechanisms against age-related cellular changes, providing insights into individual genetic predispositions to support healthy ageing and personalised lifestyle strategies."
+      },
+      "beauty": {
+        "title": "Beauty Sensor",
+        "description": "Genetic analysis of more than 20 genetic variations associated with collagen production and degradation, skin hydration, UV protection, oxidative stress, inflammatory responses, coenzyme Q10 and selenium metabolism, and cellular ageing, providing insights to support personalised skincare and nutrition strategies."
+      }
+    },
+    "contact": "Contact Us"
   }
 }

@@ -71,7 +71,7 @@ function FinalNavbar() {
         },
         {
           title: t(
-            "services.cancer_ngs_profiling.items.hereditary_cancer_screening"
+            "services.cancer_ngs_profiling.items.hereditary_cancer_screening",
           ),
           href: "/services/cancer-ngs-profiling/hereditary-cancer-screening",
           href1: "/services/cancer-ngs-profiling/hereditary-cancer-screening",
@@ -79,7 +79,7 @@ function FinalNavbar() {
         },
         {
           title: t(
-            "services.cancer_ngs_profiling.items.cancer_drug_resistance_monitoring"
+            "services.cancer_ngs_profiling.items.cancer_drug_resistance_monitoring",
           ),
           href: "/services/cancer-ngs-profiling/cancer-drug-resistance-monitoring",
           href1: "#",
@@ -101,7 +101,7 @@ function FinalNavbar() {
         },
         {
           title: t(
-            "services.genetic_disorders_ngs.items.neurological_disorders"
+            "services.genetic_disorders_ngs.items.neurological_disorders",
           ),
           href: "/services/genetic-disorders-ngs/neurological-neuromuscular-disorders",
           href1:
@@ -109,7 +109,7 @@ function FinalNavbar() {
         },
         {
           title: t(
-            "services.genetic_disorders_ngs.items.developmental_disabilities"
+            "services.genetic_disorders_ngs.items.developmental_disabilities",
           ),
           href: "/services/genetic-disorders-ngs/developmental-intellectual-disabilities",
           href1:
@@ -117,7 +117,7 @@ function FinalNavbar() {
         },
         {
           title: t(
-            "services.genetic_disorders_ngs.items.metabolic_mitochondrial"
+            "services.genetic_disorders_ngs.items.metabolic_mitochondrial",
           ),
           href: "/services/genetic-disorders-ngs/metabolic-mitochondrial-disorders",
           href1:
@@ -125,14 +125,14 @@ function FinalNavbar() {
         },
         {
           title: t(
-            "services.genetic_disorders_ngs.items.immunological_disorders"
+            "services.genetic_disorders_ngs.items.immunological_disorders",
           ),
           href: "/services/genetic-disorders-ngs/immunological-disorders",
           href1: "/services/genetic-disorders-ngs/immunological-disorders",
         },
         {
           title: t(
-            "services.genetic_disorders_ngs.items.rare_genetic_disorders"
+            "services.genetic_disorders_ngs.items.rare_genetic_disorders",
           ),
           href: "/services/genetic-disorders-ngs/rare-genetic-disorders",
           href1: "/services/genetic-disorders-ngs/rare-genetic-disorders",
@@ -146,6 +146,12 @@ function FinalNavbar() {
           comingSoon: true,
         },
       ],
+    },
+    {
+      title: t("services.lifestyle_beauty_genetic_testing"),
+      href: "/services/lifestyle-beauty-genetic-testing",
+      href1: "/services/lifestyle-beauty-genetic-testing",
+      comingSoon: false,
     },
     {
       title: t("services.prenatal_genetic"),

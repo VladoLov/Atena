@@ -102,6 +102,7 @@
           "other_genetic": "Ostalo"
         }
       },
+      "lifestyle_beauty_genetic_testing": "Genetsko testiranje za životni stil i ljepotu",
       "prenatal_genetic": "Prenatalni i novorođenački genetski skrining",
       "genomic_response": "Farmakogenomika",
       "pathogen": "NGS Profilisanje patogena",
@@ -448,5 +449,61 @@
       "description": "Kontaktirajte Atena Genomiku za upite o uslugama genetskog testiranja, konzultacijama ili mogućnostima partnerstva. Obratite se našem stručnom timu.",
       "keywords": "Kontakt Atena Genomika, Kontakt za Genetsko Testiranje, Genomska Podrška, Konzultacije, Partnerstvo"
     }
+  },
+  "LifestyleBeautyTesting": {
+    "title": "Genetsko testiranje za životni stil i ljepotu",
+    "home": {
+      "eyebrow": "NOVO U ATENA GENOMICS — GENETSKO TESTIRANJE ZA ŽIVOTNI STIL I LJEPOTU",
+      "heading": "Saznajte šta vam vaša DNK može reći o vama.",
+      "intro": "Šta ako biste na osnovu vlastitog genetskog profila mogli donositi informiranije odluke o prehrani, tjelesnoj težini, kondiciji, dobrobiti i njezi kože?",
+      "invitation": "Istražite našu novu ponudu genetskih testova i napravite prvi korak prema životnom stilu prilagođenom vama.",
+      "sensors": {
+        "weight": "Upoznajte svoj metabolizam i otkrijte personaliziraniji pristup regulaciji tjelesne težine.",
+        "nutrition": "Saznajte kako vaš organizam obrađuje hranjive tvari i donosite informiranije odluke o prehrani.",
+        "performance": "Upoznajte svoje genetske predispozicije za snagu, izdržljivost, tjelesnu izvedbu i oporavak.",
+        "burnout": "Steknite uvid u genetske predispozicije povezane s odgovorom na stres i upravljanjem stresom.",
+        "biologicalAge": "Otkrijte genetske faktore povezane sa starenjem i zauzmite proaktivan pristup zdravom starenju.",
+        "beauty": "Otkrijte genetske karakteristike svoje kože i prilagodite njegu svojim potrebama."
+      },
+      "closing": "Manje nagađanja, više razumijevanja vlastite genetike.",
+      "closingDescription": "Istražite naše genetske testove i otkrijte koji vam odgovara.",
+      "cta": "Istražite i naručite genetski test",
+      "learnMore": "Saznajte više"
+    },
+    "lifestyle": {
+      "title": "Genetsko testiranje za životni stil",
+      "description": "Genetsko testiranje za životni stil pruža uvid u individualne genetske predispozicije povezane s prehranom, metabolizmom, regulacijom tjelesne težine, tjelesnom izvedbom, odgovorom na stres i starenjem. Identificiranjem genetskih varijanti uključenih u te biološke procese, analize pružaju osnovu za odluke o personaliziranoj prehrani, tjelesnoj aktivnosti i životnom stilu."
+    },
+    "beauty": {
+      "title": "Genetsko testiranje za ljepotu",
+      "description": "Genetska testiranja za njegu kože pružaju uvid u genetske čimbenike povezane sa strukturom kože, hidratacijom, prirodnim zaštitnim mehanizmima i procesima starenja, omogućujući personalizirani pristup njezi kože na temelju individualnih genetskih karakteristika."
+    },
+    "sensors": {
+      "weight": {
+        "title": "Regulacija tjelesne mase",
+        "description": "Genetska analiza čimbenika povezanih s regulacijom tjelesne mase, metabolizmom masti i ugljikohidrata, osjećajem gladi i sitosti te individualnim odgovorom na tjelesnu aktivnost i smanjenje kalorijskog unosa, pružajući osnovu za personaliziranu prehranu i strategije regulacije tjelesne mase."
+      },
+      "nutrition": {
+        "title": "Personalizirana prehrana",
+        "description": "Genetska analiza čimbenika koji utječu na metabolizam hranjivih tvari, iskorištavanje vitamina i minerala, intolerancije na hranu i osjetljivost na pojedine sastojke prehrane, pružajući osnovu za personalizirani pristup prehrani i donošenje informiranih odluka o prehrambenim navikama."
+      },
+      "performance": {
+        "title": "Sportska izvedba",
+        "description": "Genetska analiza 26 gena povezanih s razvojem mišića, snagom, izdržljivošću, iskorištavanjem kisika, oporavkom nakon tjelesne aktivnosti i predispozicijom za sportske ozljede, pružajući osnovu za personalizirane strategije treninga i sportske prehrane."
+      },
+      "burnout": {
+        "title": "Odgovor na stres",
+        "description": "Genetska analiza čimbenika povezanih s metabolizmom neurotransmitera uključenih u odgovor na stres, individualnim odgovorom na stres i regulacijom impulzivnog ponašanja, pružajući osnovu za personalizirane strategije upravljanja stresom i prilagodbu životnih navika."
+      },
+      "biologicalAge": {
+        "title": "Biološko starenje",
+        "description": "Genetska testiranja za njegu kože pružaju uvid u genetske čimbenike povezane sa strukturom kože, hidratacijom, prirodnim zaštitnim mehanizmima i procesima starenja, omogućujući personalizirani pristup njezi kože na temelju individualnih genetskih karakteristika."
+      },
+      "beauty": {
+        "title": "Personalizirana njega kože",
+        "description": "Genetska analiza više od 20 genetskih varijanti povezanih sa sintezom i razgradnjom kolagena, hidratacijom kože, zaštitom od UV zračenja, oksidativnim stresom, upalnim odgovorom, metabolizmom koenzima Q10 i selena te procesima staničnog starenja, pružajući osnovu za personalizirane strategije njege kože i prehrane."
+      }
+    },
+    "contact": "Kontaktirajte nas"
   }
 }

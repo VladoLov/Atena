@@ -36,6 +36,12 @@ const DropDown = () => {
       href: "/services/genetic-disorders-ngs",
       href1: "/services/genetic-disorders-ngs",
     },
+
+    {
+      title: t("services.lifestyle_beauty_genetic_testing"),
+      href: "/services/lifestyle-beauty-genetic-testing",
+      href1: "/services/lifestyle-beauty-genetic-testing",
+    },
     {
       title: t("services.prenatal_genetic"),
       href: "/services/prenatal-genetic-risk-analysis",

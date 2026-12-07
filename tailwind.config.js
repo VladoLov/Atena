@@ -5,6 +5,7 @@ module.exports = {
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/newcomponents/PiereCard.jsx",
   ],
   theme: {
     extend: {
@@ -17,6 +18,7 @@ module.exports = {
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
         hexagon: "url('/hexogen/hexogen7.webp')",
+        "helix-network": "url('/helix-network.svg')",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -270,6 +272,13 @@ module.exports = {
         800: "#196e8a",
         900: "#114c61",
         950: "#092a3a",
+      },
+      helix: {
+        50: "#EFFBFE",
+        100: "#C9F3FC",
+        300: "#87E8FB",
+        700: "#16647A",
+        950: "#103747",
       },
 
       filter: {

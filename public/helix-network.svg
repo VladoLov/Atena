@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <g id="helix">
+      <path
+        d="M-25 0C-25 38 25 42 25 80S-25 122-25 160 25 202 25 240-25 282-25 320
+           M25 0C25 38-25 42-25 80S25 122 25 160-25 202-25 240 25 282 25 320"
+        stroke-width="1.8"
+      />
+      <path
+        d="M-25 0H25M-19 20H19M-19 60H19M-25 80H25M-19 100H19M-19 140H19
+           M-25 160H25M-19 180H19M-19 220H19M-25 240H25M-19 260H19M-19 300H19"
+      />
+      <path
+        d="M25 0h54l33 43h38M-25 80h-47l-28 37h-35
+           M25 160h65l39-38h26M-25 240h-51l-35 33h-27"
+      />
+      <g fill="#4BACC4" stroke="none">
+        <circle cx="79" cy="0" r="3" />
+        <circle cx="112" cy="43" r="3" />
+        <circle cx="150" cy="43" r="3" />
+        <circle cx="-72" cy="80" r="3" />
+        <circle cx="-100" cy="117" r="3" />
+        <circle cx="-135" cy="117" r="3" />
+        <circle cx="90" cy="160" r="3" />
+        <circle cx="129" cy="122" r="3" />
+        <circle cx="155" cy="122" r="3" />
+        <circle cx="-76" cy="240" r="3" />
+        <circle cx="-111" cy="273" r="3" />
+      </g>
+    </g>
+  </defs>
+
+  <g stroke="#4BACC4" opacity=".21">
+    <use href="#helix" transform="translate(40 -3) rotate(-23)" />
+    <use href="#helix" transform="translate(440 -15) rotate(24)" />
+  </g>
+</svg>

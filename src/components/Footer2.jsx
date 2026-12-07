@@ -52,28 +52,28 @@ export default function Footer2() {
       items: [
         {
           title: t(
-            "link.services.cancer_ngs_profiling.items.tumor_profiling_ngs"
+            "link.services.cancer_ngs_profiling.items.tumor_profiling_ngs",
           ),
           href: "/services/cancer-ngs-profiling/tumor-profiling-ngs",
           href1: "#",
         },
         {
           title: t(
-            "link.services.cancer_ngs_profiling.items.liquid_biopsies_ngs"
+            "link.services.cancer_ngs_profiling.items.liquid_biopsies_ngs",
           ),
           href: "/services/cancer-ngs-profiling/liquid-biopsies-ngs",
           href1: "#",
         },
         {
           title: t(
-            "link.services.cancer_ngs_profiling.items.hereditary_cancer_screening"
+            "link.services.cancer_ngs_profiling.items.hereditary_cancer_screening",
           ),
           href: "/services/cancer-ngs-profiling/hereditary-cancer-screening",
           href1: "/services/cancer-ngs-profiling/hereditary-cancer-screening",
         },
         {
           title: t(
-            "link.services.cancer_ngs_profiling.items.cancer_drug_resistance_monitoring"
+            "link.services.cancer_ngs_profiling.items.cancer_drug_resistance_monitoring",
           ),
           href: "/services/cancer-ngs-profiling/cancer-drug-resistance-monitoring",
           href1: "#",
@@ -87,7 +87,7 @@ export default function Footer2() {
       items: [
         {
           title: t(
-            "link.services.genetic_disorders_ngs.items.proactive_genomic"
+            "link.services.genetic_disorders_ngs.items.proactive_genomic",
           ),
           href: "/services/genetic-disorders-ngs/proactive-genomic",
           href1:
@@ -95,7 +95,7 @@ export default function Footer2() {
         },
         {
           title: t(
-            "link.services.genetic_disorders_ngs.items.neurological_disorders"
+            "link.services.genetic_disorders_ngs.items.neurological_disorders",
           ),
           href: "/services/genetic-disorders-ngs/neurological-disorders",
           href1:
@@ -103,7 +103,7 @@ export default function Footer2() {
         },
         {
           title: t(
-            "link.services.genetic_disorders_ngs.items.developmental_disabilities"
+            "link.services.genetic_disorders_ngs.items.developmental_disabilities",
           ),
           href: "/services/genetic-disorders-ngs/developmental-disabilities",
           href1:
@@ -111,7 +111,7 @@ export default function Footer2() {
         },
         {
           title: t(
-            "link.services.genetic_disorders_ngs.items.metabolic_mitochondrial"
+            "link.services.genetic_disorders_ngs.items.metabolic_mitochondrial",
           ),
           href: "/services/genetic-disorders-ngs/metabolic-mitochondrial-disorders",
           href1:
@@ -119,14 +119,14 @@ export default function Footer2() {
         },
         {
           title: t(
-            "link.services.genetic_disorders_ngs.items.immunological_disorders"
+            "link.services.genetic_disorders_ngs.items.immunological_disorders",
           ),
           href: "/services/genetic-disorders-ngs/immunological-disorders",
           href1: "/services/genetic-disorders-ngs/immunological-disorders",
         },
         {
           title: t(
-            "link.services.genetic_disorders_ngs.items.rare_genetic_disorders"
+            "link.services.genetic_disorders_ngs.items.rare_genetic_disorders",
           ),
           href: "/services/genetic-disorders-ngs/rare-genetic-disorders",
           href1: "/services/genetic-disorders-ngs/rare-genetic-disorders",
@@ -162,6 +162,11 @@ export default function Footer2() {
       title: t("link.services.client_specific"),
       href: "/services/client-specific-ngs-testing",
       href1: "#",
+    },
+    {
+      title: t("link.services.lifestyle_beauty_genetic_testing"),
+      href: "/services/lifestyle-beauty-genetic-testing",
+      href1: "/services/lifestyle-beauty-genetic-testing",
     },
   ];
 
@@ -227,7 +232,7 @@ export default function Footer2() {
                 <li>
                   <Link
                     className="flex justify-start  gap-1.5 lg:justify-start"
-                    href="tel:+1234567890"
+                    href="tel:+38763201361"
                   >
                     <svg
                       xmlns="http://www.w3.org/2000/svg"

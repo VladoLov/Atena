@@ -3,12 +3,11 @@ import GridCards from "@/components/component/GridCards";
 import ContactForm from "@/components/ContatForm";
 import Info from "@/newcomponents/Info";
 
-import Image from "next/image";
 
 import PartnersCarousel from "../../components/partners-carousel";
 
-
 import Tagline from "@/components/Tagline";
+import LifestyleBeautySection from "@/components/component/LifestyleBeautySection";
 
 export default function page() {
   return (
@@ -21,18 +20,15 @@ export default function page() {
         <section className="w-full bg-gradient-to-b from-platinum-200 to-platinum-300 clip-piere2 ">
           <Tagline />
         </section>
-        {/*  <CircularCards /> */}
-        <section className="w-full ">
-          <div className="inset-0 absolute -z-20 opacity-20">
-            <Image
-              src="/hexogen/hexogen5.webp"
-              alt="background DNK image"
-              fill
-              className="object-center bg-cover"
-            />
-          </div>
+        <div className="relative isolate bg-gradient-to-b from-white via-platinum-50 to-white">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 -z-10 bg-[url('/honeycomb.svg')] bg-[length:96px_auto] bg-top bg-repeat opacity-20 [mask-image:linear-gradient(to_bottom,transparent,black_12%,black_48%,transparent_78%)]"
+          />
+          {/*  <CircularCards /> */}
           <GridCards />
-        </section>
+          <LifestyleBeautySection />
+        </div>
       </div>
       <section className="bg-gradient-to-b from-platinum-200 to-platinum-300 h-fit clip-piere4 py-8">
         <Info />
