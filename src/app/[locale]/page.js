@@ -20,14 +20,13 @@ export default function page() {
         <section className="w-full bg-gradient-to-b from-platinum-200 to-platinum-300 clip-piere2 ">
           <Tagline />
         </section>
-        <div className="relative isolate bg-gradient-to-b from-white via-platinum-50 to-white">
+        <div className="relative isolate bg-gradient-to-b from-white via-helix-50 to-white">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 -z-10 bg-[url('/honeycomb.svg')] bg-[length:96px_auto] bg-top bg-repeat opacity-20 [mask-image:linear-gradient(to_bottom,transparent,black_12%,black_48%,transparent_78%)]"
+            className="pointer-events-none absolute inset-0 -z-10 bg-[url('/honeycomb.svg')] bg-[length:96px_auto] bg-top bg-repeat opacity-20 [mask-image:linear-gradient(to_bottom,transparent,black_14%,black_62%,transparent_100%)]"
           />
-          {/*  <CircularCards /> */}
-          <GridCards />
           <LifestyleBeautySection />
+          <GridCards />
         </div>
       </div>
       <section className="bg-gradient-to-b from-platinum-200 to-platinum-300 h-fit clip-piere4 py-8">

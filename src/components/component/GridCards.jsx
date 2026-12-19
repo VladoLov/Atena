@@ -16,7 +16,7 @@ function GridCards() {
   const learnMore = t("services.learn");
 
   return (
-    <div className="container mx-auto py-8 lg:pt-32 lg:mb-0 relative ">
+    <div className="container mx-auto py-8 lg:pt-12 lg:mb-0 relative ">
       <div className=" relative z-10 hidden lg:grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8 mb-32">
         {localizedCardData.map((card, index) => (
           <FlipCard

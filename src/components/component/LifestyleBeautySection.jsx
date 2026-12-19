@@ -23,7 +23,7 @@ export default function LifestyleBeautySection() {
   return (
     <section
       aria-labelledby="lifestyle-beauty-home-heading"
-      className="bg-gradient-to-b from-transparent via-helix-50/90 via-45% to-white py-12 text-helix-950 lg:py-16"
+      className="pt-12 pb-6 text-helix-950 lg:pt-16 lg:pb-8"
     >
       <div className="container mx-auto space-y-9 px-4 md:px-6">
         <header className="mx-auto max-w-2xl space-y-3 text-center">

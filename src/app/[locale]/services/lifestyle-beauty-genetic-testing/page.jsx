@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Sparkles } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { sensorIcons } from "@/components/SensorIcons";
@@ -6,12 +7,14 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Link } from "@/i18n/navigations";
 
-const lifestyleSensors = [
+const testingTabs = [
   { id: "weight", icon: sensorIcons.weight },
   { id: "nutrition", icon: sensorIcons.nutrition },
   { id: "performance", icon: sensorIcons.performance },
   { id: "burnout", icon: sensorIcons.burnout },
   { id: "biologicalAge", icon: sensorIcons.biologicalAge },
+  { id: "beautyOverview", icon: Sparkles, messageKey: "beauty" },
+  { id: "beautySensor", icon: sensorIcons.beauty, messageKey: "sensors.beauty" },
 ];
 
 export async function generateMetadata({ params: { locale } }) {
@@ -90,46 +93,29 @@ export default function LifestyleBeautyGeneticTesting() {
           </p>
           <Tabs defaultValue="weight" className="w-full">
             <TabsList
-              aria-label={t("lifestyle.title")}
-              className="grid h-auto w-full grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-5"
+              aria-label={t("title")}
+              className="grid h-auto w-full grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-7"
             >
-              {lifestyleSensors.map(({ id }) => (
+              {testingTabs.map(({ id, messageKey = `sensors.${id}` }) => (
                 <TabsTrigger
                   key={id}
                   value={id}
                   className="h-full whitespace-normal text-center data-[state=active]:bg-lightBlue-100 data-[state=active]:text-lightBlue-800"
                 >
-                  {t(`sensors.${id}.title`)}
+                  {t(`${messageKey}.title`)}
                 </TabsTrigger>
               ))}
             </TabsList>
-            {lifestyleSensors.map(({ id, icon }) => (
+            {testingTabs.map(({ id, icon, messageKey = `sensors.${id}` }) => (
               <TabsContent key={id} value={id} className="mt-4">
                 <SensorCard
                   icon={icon}
-                  title={t(`sensors.${id}.title`)}
-                  description={t(`sensors.${id}.description`)}
+                  title={t(`${messageKey}.title`)}
+                  description={t(`${messageKey}.description`)}
                 />
               </TabsContent>
             ))}
           </Tabs>
-        </section>
-
-        <section aria-labelledby="beauty-heading" className="space-y-4">
-          <h2
-            id="beauty-heading"
-            className="text-3xl font-bold text-platinum-950 md:text-4xl"
-          >
-            {t("beauty.title")}
-          </h2>
-          <p className="text-lg leading-relaxed text-platinum-950">
-            {t("beauty.description")}
-          </p>
-          <SensorCard
-            icon={sensorIcons.beauty}
-            title={t("sensors.beauty.title")}
-            description={t("sensors.beauty.description")}
-          />
         </section>
 
         <div className="rounded-xl bg-gradient-to-r from-lightBlue-300 to-lightBlue-400 p-8 text-center">
